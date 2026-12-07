@@ -16,3 +16,12 @@ tests/tmp/
 bridge/probe.png
 bridge/mapjobs/
 __pycache__/
+# Security, environment overrides & backups (system hardening)
+.env
+.env.*
+*.bak
+*.log
+*secret*
+*credential*
+*token*
+*.bak_*
